@@ -1,0 +1,54 @@
+.add-message-form {
+background: linear-gradient(90deg, #8821e9 60%, #a16ae8 100%);
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+padding: 2rem 1.5rem;
+border-radius: 1rem;
+box-shadow: 0 4px 16px rgba(136,33,233,0.15);
+max-width: 400px;
+margin: 2rem auto;
+gap: 1rem;
+}
+
+.add-message-form input[type="text"],
+.add-message-form textarea {
+	width: 100%;
+	padding: 0.75rem 1rem;
+	border: none;
+	border-radius: 0.5rem;
+	font-size: 1rem;
+	margin-bottom: 0.5rem;
+	background: #f6f2ff;
+	color: #4b217e;
+	box-shadow: 0 2px 8px rgba(136,33,233,0.07);
+}
+
+.add-message-form input[type="text"]:focus,
+.add-message-form textarea:focus {
+	outline: 2px solid #a16ae8;
+}
+
+.add-message-form button {
+	background: #4b217e;
+	color: #fff;
+	border: none;
+	border-radius: 0.5rem;
+	padding: 0.75rem 1.5rem;
+	font-size: 1rem;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+
+.add-message-form button:hover {
+	background: #311749;
+}
+
+.message-item {
+    background: #f6f2ff;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(136,33,233,0.07);
+}
